@@ -1,0 +1,114 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\AI\u0026Machine_Learning\\Bai_Tieu_Luan\\B_Tieu_Luan\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7AF45375-0ACC-46AC-95FF-C83282B9175E}|B_Tieu_Luan\\B_Tieu_Luan.pyproj|E:\\AI\u0026Machine_Learning\\Bai_Tieu_Luan\\B_Tieu_Luan\\B_Tieu_Luan\\app.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{7AF45375-0ACC-46AC-95FF-C83282B9175E}|B_Tieu_Luan\\B_Tieu_Luan.pyproj|solutionrelative:B_Tieu_Luan\\app.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\AI\u0026Machine_Learning\\Bai_Tieu_Luan\\B_Tieu_Luan\\B_Tieu_Luan\\static\\script.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:B_Tieu_Luan\\static\\script.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\AI\u0026Machine_Learning\\Bai_Tieu_Luan\\B_Tieu_Luan\\B_Tieu_Luan\\static\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:B_Tieu_Luan\\static\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\AI\u0026Machine_Learning\\Bai_Tieu_Luan\\B_Tieu_Luan\\B_Tieu_Luan\\static\\upload.jpg||{58961B49-13E0-48C0-9258-13CBC4D40279}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:B_Tieu_Luan\\static\\upload.jpg||{58961B49-13E0-48C0-9258-13CBC4D40279}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\AI\u0026Machine_Learning\\Bai_Tieu_Luan\\B_Tieu_Luan\\B_Tieu_Luan\\templates\\Index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:B_Tieu_Luan\\templates\\Index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 257,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "script.js",
+              "DocumentMoniker": "E:\\AI\u0026Machine_Learning\\Bai_Tieu_Luan\\B_Tieu_Luan\\B_Tieu_Luan\\static\\script.js",
+              "RelativeDocumentMoniker": "B_Tieu_Luan\\static\\script.js",
+              "ToolTip": "E:\\AI\u0026Machine_Learning\\Bai_Tieu_Luan\\B_Tieu_Luan\\B_Tieu_Luan\\static\\script.js",
+              "RelativeToolTip": "B_Tieu_Luan\\static\\script.js",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAqwBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-03-16T12:12:43.934Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "style.css",
+              "DocumentMoniker": "E:\\AI\u0026Machine_Learning\\Bai_Tieu_Luan\\B_Tieu_Luan\\B_Tieu_Luan\\static\\style.css",
+              "RelativeDocumentMoniker": "B_Tieu_Luan\\static\\style.css",
+              "ToolTip": "E:\\AI\u0026Machine_Learning\\Bai_Tieu_Luan\\B_Tieu_Luan\\B_Tieu_Luan\\static\\style.css",
+              "RelativeToolTip": "B_Tieu_Luan\\static\\style.css",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-03-16T12:12:42.722Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "upload.jpg",
+              "DocumentMoniker": "E:\\AI\u0026Machine_Learning\\Bai_Tieu_Luan\\B_Tieu_Luan\\B_Tieu_Luan\\static\\upload.jpg",
+              "RelativeDocumentMoniker": "B_Tieu_Luan\\static\\upload.jpg",
+              "ToolTip": "E:\\AI\u0026Machine_Learning\\Bai_Tieu_Luan\\B_Tieu_Luan\\B_Tieu_Luan\\static\\upload.jpg",
+              "RelativeToolTip": "B_Tieu_Luan\\static\\upload.jpg",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2026-03-16T12:12:41.758Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "app.py",
+              "DocumentMoniker": "E:\\AI\u0026Machine_Learning\\Bai_Tieu_Luan\\B_Tieu_Luan\\B_Tieu_Luan\\app.py",
+              "RelativeDocumentMoniker": "B_Tieu_Luan\\app.py",
+              "ToolTip": "E:\\AI\u0026Machine_Learning\\Bai_Tieu_Luan\\B_Tieu_Luan\\B_Tieu_Luan\\app.py",
+              "RelativeToolTip": "B_Tieu_Luan\\app.py",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAswC8AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2026-03-16T12:10:32.118Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.html",
+              "DocumentMoniker": "E:\\AI\u0026Machine_Learning\\Bai_Tieu_Luan\\B_Tieu_Luan\\B_Tieu_Luan\\templates\\Index.html",
+              "RelativeDocumentMoniker": "B_Tieu_Luan\\templates\\Index.html",
+              "ToolTip": "E:\\AI\u0026Machine_Learning\\Bai_Tieu_Luan\\B_Tieu_Luan\\B_Tieu_Luan\\templates\\Index.html",
+              "RelativeToolTip": "B_Tieu_Luan\\templates\\Index.html",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAkwBoAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-03-16T12:02:49.68Z"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 41,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
